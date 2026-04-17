@@ -1,0 +1,72 @@
+body {
+    text-align: center;
+    font-family: serif;
+    background: linear-gradient(to right, red, blue);
+    color: white;
+    size: 10000;
+    border-color: white;
+}
+
+#button {
+    background-color: transparent;
+    font-size: larger;
+    color: white;
+    font-style: bold;
+    font-size: larger;
+    border-radius: 100%;
+    
+}
+
+header {
+    background:purple;
+    background: linear-gradient(to right, red, blue);
+    color: white;
+    padding: 1rem;
+    text-align: center;
+    font-size: larger;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    font-size: larger;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+    font-size: larger;
+}
+
+.b {
+    width: 1000px;   
+    height: 10000px;   
+    font-size: 100px; 
+    padding: 100px;   
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background: black#007BFF;
+    color: white(255, 0, 0);
+    cursor: pointer;
+}
+
+button:hover {
+    background: lighblue#0056b3;
+}
+
+footer {
+    text-align: center;
+    padding: 10px;
+    background:#222;
+    color: white;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
